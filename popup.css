@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 380px;
+  max-height: 540px;
+  display: flex;
+  flex-direction: column;
+  background: #0b0c0e;
+  color: #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #141414;
+  border-bottom: 1px solid #24262b;
+  flex-shrink: 0;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.header-title h1 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.badge {
+  background: rgba(0, 180, 216, 0.16);
+  color: #00b4d8;
+  border: 1px solid rgba(0, 180, 216, 0.35);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.action-btn {
+  background: #1f2229;
+  color: #d1d5db;
+  border: 1px solid #30343d;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #282c36;
+  color: #ffffff;
+  border-color: #00b4d8;
+}
+
+.status-bar {
+  padding: 6px 12px;
+  font-size: 11px;
+  background: #161b22;
+  color: #f59e0b;
+  border-bottom: 1px solid #24262b;
+  flex-shrink: 0;
+}
+
+.status-bar.error {
+  color: #f87171;
+}
+
+.content {
+  overflow-y: auto;
+  flex: 1;
+  padding: 8px;
+}
+
+.comic-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.comic-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px;
+  background: #141414;
+  border: 1px solid #23252a;
+  border-radius: 8px;
+}
+
+.comic-item:hover {
+  border-color: rgba(0, 180, 216, 0.45);
+}
+
+.cover-wrap {
+  width: 46px;
+  height: 62px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #1f2229;
+  border: 1px solid #2b2e36;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cover-fallback {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f59e0b;
+}
+
+.comic-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.comic-title {
+  color: #f3f4f6;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.comic-title:hover {
+  color: #00b4d8;
+}
+
+.progress-line {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.resume-link {
+  color: #f59e0b;
+  text-decoration: none;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.resume-link:hover {
+  text-decoration: underline;
+}
+
+.latest-text {
+  color: #9ca3af;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}
+
+.empty-state {
+  padding: 28px 16px;
+  text-align: center;
+  color: #9ca3af;
+  line-height: 1.5;
+  font-size: 12px;
+}

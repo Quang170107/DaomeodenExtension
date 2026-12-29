@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <title>Đảo Mèo — Truyện Đã Theo Dõi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-title">
+      <h1>Truyện Đã Theo Dõi</h1>
+      <span id="count-badge" class="badge">0</span>
+    </div>
+    <div class="header-actions">
+      <button id="export-btn" type="button" class="action-btn" title="Xuất danh sách ra tệp JSON">Xuất JSON</button>
+      <button id="import-btn" type="button" class="action-btn" title="Nhập danh sách từ tệp JSON">Nhập JSON</button>
+      <input id="import-input" type="file" accept="application/json,.json" hidden>
+    </div>
+  </header>
+
+  <div id="status-bar" class="status-bar" hidden></div>
+
+  <main id="content" class="content">
+    <ul id="comic-list" class="comic-list"></ul>
+    <div id="empty-state" class="empty-state" hidden>
+      Chưa có truyện nào. Mở daomeoden.net/user/bookmarks hoặc nhấn 'Theo dõi' trên daomeoden.net — extension sẽ tự động lưu tại đây.
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

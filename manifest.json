@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Đảo Mèo — Lưu Theo Dõi & Load Nhanh",
+  "version": "1.0.0",
+  "description": "Tự động lưu trữ truyện đã theo dõi, tải ngay 100% ảnh chương hiện tại và tự động tải trước liên tiếp toàn bộ các chương sau trên daomeoden.net.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://daomeoden.net/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Đảo Mèo — Truyện Đã Theo Dõi",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://daomeoden.net/*"],
+      "js": ["page-hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://daomeoden.net/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}
